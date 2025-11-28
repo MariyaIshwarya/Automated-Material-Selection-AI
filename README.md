@@ -1,6 +1,6 @@
-# Industrial Materials Database
+# Automated Material Selection
 
-Material database management system for industrial engineering applications with AI-powered material property prediction.
+Automated Material Selection system for industrial engineering applications with AI-powered material property prediction.
 
 ## 🏗️ Project Structure
 
